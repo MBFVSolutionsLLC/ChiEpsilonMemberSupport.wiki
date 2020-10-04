@@ -28,9 +28,13 @@ Step 2 - Click on the ```Servers``` tab then move down until you see the ```Add 
 
 ![image](https://user-images.githubusercontent.com/5949285/95030005-ff589a80-0671-11eb-81bd-8ccf00e06329.png)
 
-Step 3 - Give the server a name and type in the ip address ```70.37.78.5``` and make user port is the default ```19132```
+Step 3 - Give the server a name and type in the ip address ```70.37.78.5``` and make user port is the default ```19132``` click ```Save``` button
 
 ![image](https://user-images.githubusercontent.com/5949285/95030037-2f07a280-0672-11eb-97f2-bba83536c840.png)
+
+Step 4 - Click on the newly created server name on the bottom of the screen.
+
+Step 5 - You should be able to be logged in.
 
 
 
