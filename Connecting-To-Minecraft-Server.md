@@ -30,7 +30,7 @@ Step 2 - Click on the ```Servers``` tab then move down until you see the ```Add 
 
 Step 3 - Give the server a name and type in the ip address ```minecraft.chi-epsilon.org``` and make user port is the default ```19132``` click ```Save``` button
 
-![image](https://user-images.githubusercontent.com/5949285/95030037-2f07a280-0672-11eb-97f2-bba83536c840.png)
+![image](https://user-images.githubusercontent.com/5949285/96209876-49753200-0f36-11eb-984c-022fea304c12.png)
 
 Step 4 - Click on the newly created server name on the bottom of the screen.
 
