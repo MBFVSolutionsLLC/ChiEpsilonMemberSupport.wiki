@@ -12,7 +12,7 @@ In order to play the Minecraft server you need to register you Minecraft account
 
 Step 1 - Login to https://xehub.azurewebsites.net/
 
-Step 2 - Go to your profile page and under the ```Minerfact User Name``` put your Minecraft Bedrock user name
+Step 2 - Go to your profile page and under the ```Minecraft User Name``` put your Minecraft Bedrock user name
 
 ![image](https://user-images.githubusercontent.com/5949285/95029930-76416380-0671-11eb-9b82-695bf7f3eced.png)
 
